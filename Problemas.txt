@@ -1,2 +1,20 @@
 Consertar problema no gmail:
-getaddrinfo ENOTFOUND smtp.example.com
+getaddrinfo ENOTFOUND smtp.example.
+
+Consertar a aba de contatos para que seja possível enviar gmails.
+
+2- Fazer mais animações personalizadas.
+
+3- Links personalizados para redes socias ( Melhorar o desing do direcionamento ).
+
+4- Melhorar detalhes da tela home.
+
+5- Deixa-lo mais dinâmico e visual.
+
+6- Ajustar letras do site inteiro.
+
+7- Melhora a palheta de cores.
+
+8- Colocar mais gifs e vídeos para deixar mais interativo.
+
+9- 
