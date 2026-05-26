@@ -1,0 +1,2 @@
+Consertar problema no gmail:
+getaddrinfo ENOTFOUND smtp.example.com
